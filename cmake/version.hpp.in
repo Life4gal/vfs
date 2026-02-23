@@ -50,3 +50,39 @@
 #define VFS_GIT_COMMIT_INFO "@VFS_GIT_COMMIT_INFO@"
 #define VFS_GIT_COMMIT_INFO_SHORT "@VFS_GIT_COMMIT_INFO_SHORT@"
 #define VFS_GIT_COMMIT_INFO_FULL "@VFS_GIT_COMMIT_INFO_FULL@"
+
+// =========================================================
+// MUTEX
+// =========================================================
+
+#ifndef VFS_FILE_MUTEX
+
+#define VFS_FILE_MUTEX_HEADER <vfs/mutex.hpp>
+#define VFS_FILE_MUTEX TrivialMutex
+
+#endif
+
+#ifndef VFS_FILESYSTEM_MUTEX
+
+#define VFS_FILESYSTEM_MUTEX_HEADER <vfs/mutex.hpp>
+#define VFS_FILESYSTEM_MUTEX TrivialMutex
+
+#endif
+
+#ifndef VFS_VFS_MUTEX
+
+#define VFS_VFS_MUTEX_HEADER <vfs/mutex.hpp>
+#define VFS_VFS_MUTEX TrivialMutex
+
+#endif
+
+// =========================================================
+// LOG
+// =========================================================
+
+#ifndef VFS_LOG_OUTPUT
+
+#define VFS_LOG_OUTPUT_HEADER <stdio.h>
+#define VFS_LOG_OUTPUT stderr
+
+#endif

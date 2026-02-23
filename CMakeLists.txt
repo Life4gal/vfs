@@ -102,12 +102,27 @@ target_compile_features(
 set(
 		VFS_SOURCE_FILES_PUBLIC
 		
+		${PROJECT_SOURCE_DIR}/include/vfs/file_info.hpp
+		${PROJECT_SOURCE_DIR}/include/vfs/mutex.hpp
+		${PROJECT_SOURCE_DIR}/include/vfs/mount_point.hpp
+
 		${PROJECT_SOURCE_DIR}/include/vfs/file.hpp
+		${PROJECT_SOURCE_DIR}/include/vfs/filesystem.hpp
+
+		${PROJECT_SOURCE_DIR}/include/vfs/native_file.hpp
+		${PROJECT_SOURCE_DIR}/include/vfs/native_filesystem.hpp
+
+		${PROJECT_SOURCE_DIR}/include/vfs/virtual_filesystem.hpp
+		${PROJECT_SOURCE_DIR}/include/vfs/vfs.hpp
 )
 
 set(
 		VFS_SOURCE_FILES_PRIVATE
 
+		${PROJECT_SOURCE_DIR}/src/native_file.cpp
+		${PROJECT_SOURCE_DIR}/src/native_filesystem.cpp
+
+		${PROJECT_SOURCE_DIR}/src/virtual_filesystem.cpp
 )
 
 set_source_files_properties(
