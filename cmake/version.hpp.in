@@ -1,0 +1,52 @@
+#pragma once
+
+// =========================================================
+// VERSION
+// =========================================================
+
+#define VFS_MAJOR_VERSION @PD_MAJOR_VERSION@
+#define VFS_MINOR_VERSION @PD_MINOR_VERSION@
+#define VFS_PATCH_VERSION @PD_PATCH_VERSION@
+#define VFS_VERSION "@PD_VERSION@"
+
+#define VFS_VERSION_STRING \
+    "@PROJECT_NAME@ v" VFS_VERSION \
+    " (" VFS_GIT_COMMIT_INFO_SHORT ")"
+
+// =========================================================
+// PLATFORM
+// =========================================================
+
+#define @VFS_PLATFORM_NAME@
+
+// =========================================================
+// ARCHITECTURE
+// =========================================================
+
+#define @VFS_ARCH_NAME@
+
+// =========================================================
+// COMPILER
+// =========================================================
+
+#define @VFS_COMPILER_NAME@
+
+// =========================================================
+// BUILD TYPE
+// =========================================================
+
+#define VFS_BUILD_TYPE "@CMAKE_BUILD_TYPE@"
+
+// =========================================================
+// GIT INFO
+// =========================================================
+
+#define VFS_GIT_BRANCH_NAME "@VFS_GIT_BRANCH_NAME@"
+#define VFS_GIT_COMMIT_HASH "@VFS_GIT_COMMIT_HASH@"
+#define VFS_GIT_COMMIT_DATE "@VFS_GIT_COMMIT_DATE@"
+#define VFS_GIT_DIRTY_FLAG "@VFS_GIT_DIRTY_FLAG@"
+#define VFS_GIT_DIRTY_STATUS "@VFS_GIT_DIRTY_STATUS@"
+#define VFS_GIT_TAG "@VFS_GIT_TAG@"
+#define VFS_GIT_COMMIT_INFO "@VFS_GIT_COMMIT_INFO@"
+#define VFS_GIT_COMMIT_INFO_SHORT "@VFS_GIT_COMMIT_INFO_SHORT@"
+#define VFS_GIT_COMMIT_INFO_FULL "@VFS_GIT_COMMIT_INFO_FULL@"

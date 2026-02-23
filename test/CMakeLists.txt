@@ -1,0 +1,16 @@
+project(
+		VFSTest
+		LANGUAGES CXX
+)
+
+add_executable(
+		${PROJECT_NAME} 
+		
+		${CMAKE_CURRENT_SOURCE_DIR}/main.cpp
+) 
+
+add_test(
+		NAME ${PROJECT_NAME}
+		COMMAND ${PROJECT_NAME}
+		WORKING_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}
+)
